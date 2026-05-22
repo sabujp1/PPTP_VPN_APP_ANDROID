@@ -1,0 +1,6 @@
+{
+  "name": "PPTP Tunnel",
+  "description": "A high-performance Android PPTP VPN client with a clean one-tap connection UI, auto-reconnect logic, and persistent configuration logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
